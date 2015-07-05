@@ -12,3 +12,5 @@ Yoshimi is a MIDI software synthesizer for Linux.  Some of its recommendables:
 * Extensive microtonal capability
 
 Originally based on the 2.4.0 version of [ZynAddSubFX](http://zynaddsubfx.sourceforge.net/) (Copyright 2002-2009 [Nasca Octavian Paul](http://www.paulnasca.com/)), development of Yoshimi has continued in its own directions for quite a few years now, including extensive optimization for audio and MIDI performance under Linux, UI improvements, progressive extension of user-level access to all controls. Development and refinement continues, both visually and within its tone, control, and data flow. And since the beginning, many amazing patches have since been written explicitly for Yoshimi, quite a few of which are included with its installation.
+
+We also have a [general overview].
