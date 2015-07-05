@@ -1,4 +1,4 @@
-Welcome to the Yoshimi Wiki!
+# Welcome to the Yoshimi Wiki!
 
 Yoshimi is a MIDI software synthesizer for Linux.  Here are some of the many reasons we love it:
 
