@@ -16,8 +16,8 @@ Originally based on the 2.4.0 version of [ZynAddSubFX](http://zynaddsubfx.source
 
 We also have a [Conceptual Overview](Conceptual-Overview) for your reading pleasure, as well as a growing set of [Questions and Answers](Questions-and-Answwers).
 
-Some screenshots:
+Some screenshots.
 
 AddSynth configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)
 AddVoice configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)
-Patch banks:  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)
+A patch bank:  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)
