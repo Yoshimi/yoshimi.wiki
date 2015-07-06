@@ -7,8 +7,8 @@ Yoshimi is a MIDI software synthesizer for Linux.  Some of its recommendables:
 * Extensive effects capabilities, within patches as well as covering entire application instances
 * Polyphonic and/or monophonic, in multiple simultaneous patches, in one or more MIDI channels
 * 16, 32, or 64 simultaneous patches
-* Vector control, to manipulate 2 or 4 patches simultaneously live
 * All patches have separate ports accessable with JACK
+* Vector control, to manipulate 2 or 4 patches simultaneously live
 * NRPNs (Non Registered Parameter Numbers) for creation of custom MIDI controllability
 * Extensive microtonal capability
 
