@@ -31,4 +31,7 @@ A kit list, for controlling sets of patches:
 ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Kit.png)  
 PadSynth configuration:  
 ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/PadSynth.png)  
-
+The Panel, for controlling relative volumes of multiple patches:  
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Panel.png)  
+SubSynth configuration:  
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/SubSynth.png)  
