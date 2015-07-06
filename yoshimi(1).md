@@ -1,6 +1,5 @@
 ~~~~~
 
-
 NAME
 
        yoshimi - A software synthesizer based on ZynAddSubFX
