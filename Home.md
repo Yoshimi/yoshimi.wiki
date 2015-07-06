@@ -18,7 +18,8 @@ We also have a [Conceptual Overview](Conceptual-Overview) for your reading pleas
 
 Some screenshots.
 
-Our front window: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Front.png)
+Our front window: 
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Front.png)
 AddSynth configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)
 AddVoice configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)
 A patch bank:  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)
