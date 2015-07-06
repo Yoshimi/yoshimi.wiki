@@ -21,3 +21,23 @@ up much space.
 This discussion was had a long time ago, and it was generally agreed that the
 increased size of an entire parameter set was relatively unimportant compared
 with losing a sound that you might have temporarily disabled.
+
+* The new colours look very nice but why would I want to know which engines a
+patch uses?
+
+The three engines produce sounds in very different ways and this affects their
+processing needs.
+
+Working in reverse order, PadSynth is a wavetable player and takes quite a long
+time to generate a new set of tables, so some parameters can't be changed in
+real time. However, once running it places the least loading on your processor.
+
+SubSynth generates its sound using a bank of 64 filters fed with white noise.
+Because the number of filters is fixed (although their settings are fully
+variable) the processor load is fairly predictable although rather more than
+that of PadSynth.
+
+AddSynth is the 800LB gorilla! It calculates waveshapes on-the-fly, can have
+multiple independent 'voices' and complex filters and modulators. As well as a
+high running load, it performs extensive calculations every time you press a
+key.
