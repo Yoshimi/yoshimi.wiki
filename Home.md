@@ -22,4 +22,4 @@ Our front window:
 ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Front.png)  
 AddSynth configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)  
 AddVoice configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)  
-A patch bank:  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)  
+One of several sets of instruments (patch banks):  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Instrument.png)  
