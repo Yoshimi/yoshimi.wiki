@@ -1,6 +1,6 @@
 # Approaches to Setup
 
-There are many different ways that people use Yoshimi, and more than a few varieties of approaches to setup.  On this page we outline just a few of many thoughts our users employ.
+There are many different ways that people use Yoshimi, and more than a few varieties of approaches to setup.  On this page we outline just a few of many thoughts we and others are using.
 
 The most significant distinction, is probably using ALSA more or less alone, as diverging from the use of Jackd.
 
