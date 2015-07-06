@@ -1,4 +1,4 @@
-# Approaches to Setup
+# Basic Setup
 
 There are many different ways that people use Yoshimi, and more than a few varieties of approaches to setup.  On this page we outline just a few of many thoughts we and others are using.
 
