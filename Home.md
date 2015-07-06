@@ -16,6 +16,8 @@ Originally based on the 2.4.0 version of [ZynAddSubFX](http://zynaddsubfx.source
 
 We also have a [Conceptual Overview](Conceptual-Overview) for your reading pleasure, as well as a growing set of [Questions and Answers](Questions-and-Answwers).
 
-A Collage Screenshot showing some of Yoshimi's capability is below.
+Some screenshots:
 
-![Yoshimi -- Partial Collage Screenshot](https://raw.githubusercontent.com/abrolag/yoshimi/master/Miscellany/Images/Collage.png)
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)
