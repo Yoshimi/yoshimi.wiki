@@ -25,3 +25,5 @@ The virtual keyboard and its controls:
 AddSynth configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)  
 AddVoice configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)  
 One of several sets of instruments (patch banks):  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Instrument.png)  
+A kit list, for controlling sets of patches:  
+![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Kit.png)  
