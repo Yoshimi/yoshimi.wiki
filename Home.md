@@ -18,6 +18,6 @@ We also have a [Conceptual Overview](Conceptual-Overview) for your reading pleas
 
 Some screenshots:
 
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)
+AddSynth configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)
+AddVoice configuration: ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)
+Patch banks:  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Bank.png)
