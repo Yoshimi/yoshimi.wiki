@@ -20,8 +20,7 @@ This discussion was had a long time ago, and it was generally agreed that the
 increased size of an entire parameter set was relatively unimportant compared
 with losing a sound that you might have temporarily disabled.
 
-====The new colours look very nice, but why would I want to know which engines a
-patch uses?====
+====The new colours look very nice, but why would I want to know which engines a patch uses?====
 
 The three engines produce sounds in very different ways and this affects their
 processing needs.
