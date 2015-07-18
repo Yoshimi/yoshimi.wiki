@@ -20,19 +20,19 @@ We also have a [Conceptual Overview](Conceptual-Overview) for your reading pleas
 Some screenshots.
 
 Our front window:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Front.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/Front.png)  
 The virtual keyboard and its controls:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Keyboard.png)
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/Keyboard.png)
 AddSynth configuration:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddSynth.png)  
-AddVoice configuration:  ![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/AddVoice.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/AddSynth.png)  
+AddVoice configuration:  ![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/AddVoice.png)  
 One of several sets of instruments (patch banks):  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Instrument.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/Instrument.png)  
 A kit list, for controlling sets of patches:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Kit.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/Kit.png)  
 PadSynth configuration:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/PadSynth.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/PadSynth.png)  
 The Panel, for controlling relative volumes of multiple patches:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/Panel.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/Panel.png)  
 SubSynth configuration:  
-![](https://github.com/abrolag/yoshimi/blob/master/Miscellany/Images/SubSynth.png)  
+![](https://github.com/Yoshimi/yoshimi/blob/master/Miscellany/Images/SubSynth.png)  
